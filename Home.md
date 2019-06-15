@@ -4,3 +4,6 @@ Artificial Life Contest (ALifeC) is a competition of artificial microorganisms (
 The documentation, game rules and source codes for the simulation of the artificial environment and graphics are all freely available: the petri class, the agar, the colonies, an abstract microorganism and several examples of simple MOs. They are available in this site.
 
 The last sourcecode version can be downloaded from here.
+
+Content
+[How to install](https://github.com/sergiodelcastillo/alifec/wiki/How-to-install-ALifeC)
