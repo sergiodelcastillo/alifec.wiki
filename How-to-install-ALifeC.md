@@ -13,3 +13,11 @@ So please follow the installation instruction for your current platform.
 Ensure that JAVA_HOME is set properly.
 
 ### Installing Mingw on windows
+MinGW will provide C++ compiler for windows. 
+Enable the packages: mingw32-gcc-g++.bin
+
+Update the PATH environment variable to point to folder <mingw inst dir/bin>:
+For example:
+if you installed MinGW in C:\MinGW\bin so you will need to add the following:
+C:\MinGW\bin;
+
