@@ -5,5 +5,5 @@ The documentation, game rules and source codes for the simulation of the artific
 
 The last sourcecode version can be downloaded from here.
 
-Content
-[How to install](https://github.com/sergiodelcastillo/alifec/wiki/How-to-install-ALifeC)
+## # Content
+1. [Installation instructions](https://github.com/sergiodelcastillo/alifec/wiki/How-to-install-ALifeC)
