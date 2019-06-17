@@ -14,6 +14,7 @@ Ensure that JAVA_HOME is set properly.
 
 ### Installing Mingw on windows
 Web Site for 32 bit: https://mingw.org/
+
 Web Site for 64 bit: https://mingw-w64.org/
 
 MinGW will provide C++ compiler for Windows platform. 
