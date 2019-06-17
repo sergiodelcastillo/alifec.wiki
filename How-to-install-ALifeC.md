@@ -10,7 +10,7 @@ The platform only supports:
 
 So please follow the installation instruction for your current platform.
 
-Ensure that JAVA_HOME is set properly.
+Ensure JAVA_HOME is set properly.
 
 ### Installing Mingw on windows
 Web Site for 32 bit: https://mingw.org/
