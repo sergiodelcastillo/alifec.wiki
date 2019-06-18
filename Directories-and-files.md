@@ -2,9 +2,9 @@ The software is structured as follows:
 
 **data**: contest related files 
 
-**data/Contest-<name>**: this folder contains information of specific contest. 
+**data/Contest-<name>**: this folder contains information of an specific contest. 
 
-**data/Contest-<name>/Backup**: A backup file will be generated when a tournament is completed if the property "contest_mode" was set to 1 (competition). This backup file is enough to recovery the whole history of tournaments in this specific contest.
+**data/Contest-<name>/Backup**: A backup file will be generated when a tournament is completed if the property "contest_mode" was set to 1 (competition). This backup file is enough to recovery the whole history of tournaments in this contest.
 
 **data/Contest-<name>/compiled**: this temporary contains the compiled resources (.class for Java or .so for C/C++).
 
