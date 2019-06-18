@@ -16,6 +16,8 @@ The software is structured as follows:
 
 **data/Contest-<name>/Report**: report files contain a summary of the competitors' ranking. 
 
+**data/Contest-<name>/competitors**: list of competitors.
+
 **app**: application related files
 
 **app/cpp**: JNI implementation to support C++ code. This content is copied to data/Contest-<name>/cpp folder when a new contest is created.
