@@ -36,15 +36,15 @@ if countdown.display is true, then this property will set the value to start the
 
 Configuration sample:
 
-`pause.between.battles=200
+`pause.between.battles=200`
 
-contest.name=Contest-01
+`contest.name=Contest-01`
 
-contest.mode=0
+`contest.mode=0`
 
-nutrients=1,2,3,4,5,100,
+`nutrients=1,2,3,4,5,100,`
 
-countdown.display=true
+`countdown.display=true`
 
-countdown.max=3`
+`countdown.max=3`
 
