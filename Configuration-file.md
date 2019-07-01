@@ -34,7 +34,7 @@ If this property is true then an initial countdown will be displayed before star
 
 if countdown.display is true, then this property will set the value to start the countdown.
 
-### Configuration sample:
+### Configuration sample
 
 `pause.between.battles=200`
 
