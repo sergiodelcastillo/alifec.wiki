@@ -1,5 +1,5 @@
 ## Configuration file
-The configuration file allows to modify default values.
+The configuration file allows to modify default values. The available options are:
 
 **pause.between.battles**
 
