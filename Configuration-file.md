@@ -12,7 +12,7 @@ The name of the current contest. The software can only load one specific contest
 **contest.mode**
 
 There are two options: 
-* 0 (programmer): designed to be used by the competitor when it is developing the strategy. The framework does perform specific checks and do not store any simulation information. 
+* 0 (programmer): designed to be used by the competitor when it is developing the strategy. 
 * 1 (competition): designed to run the competitions. The framework will save every battle result in order to have an history during the competition.
 
 **nutrients**
